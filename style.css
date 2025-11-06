@@ -1,0 +1,155 @@
+/*
+  Reset e Definições Globais
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Cores Inspiradas na bandeira Pan-Africana */
+    --cor-primaria: #000000;      /* Preto (Força e Identidade) */
+    --cor-secundaria: #DA291C;    /* Vermelho (Sangue, Luta) */
+    --cor-destaque: #009A44;      /* Verde (Terra, Riqueza) */
+    --cor-fundo: #f4f4f4;
+    --cor-texto-claro: #ffffff;
+    --cor-texto-escuro: #333333;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto-escuro);
+}
+
+/* ------------------ CABEÇALHO ------------------ */
+.cabecalho {
+    background: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+    padding: 1.5rem 0;
+    text-align: center;
+    border-bottom: 5px solid var(--cor-destaque);
+}
+
+.cabecalho h1 {
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+}
+
+.cabecalho nav ul {
+    list-style: none;
+}
+
+.cabecalho nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.cabecalho nav ul li a {
+    color: var(--cor-texto-claro);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.cabecalho nav ul li a:hover {
+    color: var(--cor-secundaria);
+}
+
+/* ------------------ CONTEÚDO PRINCIPAL ------------------ */
+.conteudo-principal {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.secao {
+    background: var(--cor-texto-claro);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.secao h2 {
+    color: var(--cor-primaria);
+    margin-bottom: 15px;
+    border-left: 5px solid var(--cor-secundaria);
+    padding-left: 10px;
+}
+
+.secao.destaque {
+    background-color: #ffe0b2; /* Um tom de apoio mais claro */
+    border: 2px solid #ffb300;
+}
+
+figure {
+    margin-top: 15px;
+    text-align: center;
+}
+
+figcaption {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 5px;
+}
+
+ul {
+    margin: 15px 0 15px 20px;
+    list-style-type: square;
+}
+
+/* Botão de Ação */
+.botao {
+    display: inline-block;
+    background: var(--cor-secundaria);
+    color: var(--cor-texto-claro);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.botao:hover {
+    background: var(--cor-destaque);
+}
+
+/* ------------------ RODAPÉ ------------------ */
+.rodape {
+    background: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 20px;
+}
+
+.rodape p {
+    margin-bottom: 10px;
+}
+
+.rodape a {
+    color: #ffb300; /* Cor dourada para destacar links */
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.rodape a:hover {
+    color: var(--cor-destaque);
+}
+
+.rodape .separador {
+    color: var(--cor-texto-claro);
+}
+
+.rodape .direitos {
+    margin-top: 15px;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+}
